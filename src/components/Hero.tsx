@@ -5,7 +5,7 @@ import { useFinePointer } from '../hooks/useMedia';
 import { useSmoothScroll } from '../hooks/smoothScroll';
 import { EASE, Magnetic, Particles } from './fx';
 import { SeriesMark } from './Poster';
-import { LinkedInIcon, GitHubIcon, InstagramIcon, LeetCodeIcon } from './SocialIcons';
+import { LinkedInIcon, GitHubIcon, InstagramIcon, LeetCodeIcon, SnapchatIcon } from './SocialIcons';
 
 const container = { hidden: {}, show: { transition: { staggerChildren: 0.09, delayChildren: 0.25 } } };
 const item = {
@@ -297,6 +297,17 @@ export default function Hero({ onPlay, onResume, profileId }: { onPlay: () => vo
               className="group flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 bg-ink-2/80 text-bone transition hover:border-[#E1306C] hover:bg-gradient-to-tr hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888] hover:text-white hover:scale-110 shadow-sm"
             >
               <InstagramIcon className="h-4 w-4" />
+            </a>
+
+            {/* Snapchat */}
+            <a
+              href={profile.links.snapchat}
+              target="_blank"
+              rel="noreferrer"
+              title="Dhanush Ram on Snapchat (@dhanuseyyy_23)"
+              className="group flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 bg-ink-2/80 text-bone transition hover:border-[#FFFC00] hover:bg-[#FFFC00] hover:text-black hover:scale-110 shadow-sm"
+            >
+              <SnapchatIcon className="h-4 w-4 text-[#FFFC00] group-hover:text-black" />
             </a>
           </div>
         </motion.div>

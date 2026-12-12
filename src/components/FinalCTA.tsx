@@ -4,7 +4,7 @@ import { profile } from '../data/portfolio';
 import { useSmoothScroll } from '../hooks/smoothScroll';
 import { EASE, Magnetic, Particles } from './fx';
 import { SeriesMark } from './Poster';
-import { LinkedInIcon, GitHubIcon, InstagramIcon, LeetCodeIcon, MailIcon } from './SocialIcons';
+import { LinkedInIcon, GitHubIcon, InstagramIcon, LeetCodeIcon, MailIcon, SnapchatIcon } from './SocialIcons';
 
 export default function FinalCTA({ onReplay, onLetsBuild }: { onReplay: () => void; onLetsBuild?: () => void }) {
   const ref = useRef<HTMLElement>(null);
@@ -49,6 +49,13 @@ export default function FinalCTA({ onReplay, onLetsBuild }: { onReplay: () => vo
       cursor: 'link',
       icon: <InstagramIcon className="h-4 w-4 text-[#E1306C] group-hover:text-white" />,
       hoverBg: 'hover:border-[#E1306C] hover:bg-gradient-to-r hover:from-[#f09433] hover:via-[#dc2743] hover:to-[#bc1888]',
+    },
+    {
+      label: 'Snapchat',
+      href: profile.links.snapchat,
+      cursor: 'link',
+      icon: <SnapchatIcon className="h-4 w-4 text-[#FFFC00] group-hover:text-black" />,
+      hoverBg: 'hover:border-[#FFFC00] hover:bg-[#FFFC00] hover:text-black',
     },
     {
       label: 'Email',

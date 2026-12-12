@@ -2,7 +2,7 @@ import { useState } from 'react';
 import { motion } from 'framer-motion';
 import { achievements, certifications, education, experience, profile, projects, skillCategories } from '../data/portfolio';
 import { EASE, Magnetic, SectionHeading } from './fx';
-import { LinkedInIcon, GitHubIcon, InstagramIcon, LeetCodeIcon, MailIcon } from './SocialIcons';
+import { LinkedInIcon, GitHubIcon, InstagramIcon, LeetCodeIcon, MailIcon, SnapchatIcon } from './SocialIcons';
 
 /** THE FULL STORY — a designed resume preview plus view / download actions. */
 export default function ResumeSection({ onView }: { onView: () => void }) {
@@ -138,6 +138,15 @@ export function ResumeSheet() {
             >
               <InstagramIcon className="h-3 w-3" /> Instagram ↗
             </a>
+            <a
+              href={profile.links.snapchat}
+              target="_blank"
+              rel="noreferrer"
+              title="Snapchat Profile"
+              className="inline-flex items-center gap-1 rounded bg-[#FFFC00]/15 px-2 py-0.5 text-[11px] font-semibold text-[#FFFC00] hover:bg-[#FFFC00] hover:text-black transition border border-[#FFFC00]/40"
+            >
+              <SnapchatIcon className="h-3 w-3" /> Snapchat ↗
+            </a>
           </div>
         </div>
       </header>
@@ -183,7 +192,18 @@ export function ResumeSheet() {
           {projects.map((p) => (
             <div key={p.id} className="mb-3">
               <div className="flex flex-wrap justify-between gap-x-3">
-                <p className="text-sm font-semibold text-bone">{p.title}</p>
+                {p.github ? (
+                  <a
+                    href={p.github}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="text-sm font-semibold text-bone transition hover:text-crimson-2"
+                  >
+                    {p.title} ↗
+                  </a>
+                ) : (
+                  <p className="text-sm font-semibold text-bone">{p.title}</p>
+                )}
                 <p className="text-xs text-smoke">{p.year}</p>
               </div>
               <p className="text-xs text-mist">{p.stack.join(', ')}</p>

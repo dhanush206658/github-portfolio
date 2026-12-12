@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { profile } from '../data/portfolio';
 import { useScrollLock } from '../hooks/smoothScroll';
 import { EASE } from './fx';
-import { LinkedInIcon, GitHubIcon, InstagramIcon, LeetCodeIcon, MailIcon } from './SocialIcons';
+import { LinkedInIcon, GitHubIcon, InstagramIcon, LeetCodeIcon, MailIcon, SnapchatIcon } from './SocialIcons';
 
 export default function LetsBuildModal({ onClose }: { onClose: () => void }) {
   useScrollLock(true);
@@ -240,6 +240,16 @@ export default function LetsBuildModal({ onClose }: { onClose: () => void }) {
                   className="flex items-center gap-2 rounded border border-[#e1306c]/40 bg-[#e1306c]/20 px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-white backdrop-blur-sm transition hover:bg-[#e1306c]/50 sm:px-6 sm:py-3 sm:text-sm"
                 >
                   <InstagramIcon className="h-4 w-4" /> INSTAGRAM
+                </a>
+
+                {/* Snapchat Profile Button */}
+                <a
+                  href={profile.links.snapchat}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="flex items-center gap-2 rounded border border-[#FFFC00]/40 bg-[#FFFC00]/15 px-5 py-2.5 text-xs font-bold uppercase tracking-wider text-[#FFFC00] backdrop-blur-sm transition hover:bg-[#FFFC00] hover:text-black sm:px-6 sm:py-3 sm:text-sm"
+                >
+                  <SnapchatIcon className="h-4 w-4" /> SNAPCHAT
                 </a>
 
                 {/* Copy Email Button */}
@@ -558,6 +568,21 @@ export default function LetsBuildModal({ onClose }: { onClose: () => void }) {
                       </span>
                       <span className="ml-2 shrink-0 font-bold text-[#e1306c]">
                         Follow ↗
+                      </span>
+                    </a>
+
+                    <a
+                      href={profile.links.snapchat}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="flex w-full items-center justify-between rounded bg-[#252525] px-3 py-2 text-left text-xs text-[#ddd] transition hover:bg-[#333] hover:text-white"
+                    >
+                      <span className="flex items-center gap-2 truncate">
+                        <SnapchatIcon className="h-3.5 w-3.5 shrink-0 text-[#FFFC00]" />
+                        Snapchat (@dhanuseyyy_23)
+                      </span>
+                      <span className="ml-2 shrink-0 font-bold text-[#FFFC00]">
+                        Add ↗
                       </span>
                     </a>
                   </div>

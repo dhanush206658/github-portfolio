@@ -91,9 +91,10 @@ export default function Seasons({
                     if (tvCert && onOpenCert) return () => onOpenCert(tvCert);
                   }
 
-                  // Season 4: The Four Originals + Hackathons & Workshops
+                  // Season 4: Originals + Hackathons & Workshops
                   if (e.code === 'S04 E01') {
                     const p = projects.find((p) => p.id === 'hybrid-team-productivity');
+                    if (p?.github) return () => window.open(p.github, '_blank', 'noreferrer');
                     if (p && onOpenProject) return () => onOpenProject(p);
                   }
                   if (e.code === 'S04 E02') {
@@ -102,10 +103,12 @@ export default function Seasons({
                   }
                   if (e.code === 'S04 E03') {
                     const p = projects.find((p) => p.id === 'auditorium-booking-system');
+                    if (p?.github) return () => window.open(p.github, '_blank', 'noreferrer');
                     if (p && onOpenProject) return () => onOpenProject(p);
                   }
                   if (e.code === 'S04 E04') {
                     const p = projects.find((p) => p.id === 'civic-issue-complaint');
+                    if (p?.github) return () => window.open(p.github, '_blank', 'noreferrer');
                     if (p && onOpenProject) return () => onOpenProject(p);
                   }
                   if (e.code === 'S04 E05') {

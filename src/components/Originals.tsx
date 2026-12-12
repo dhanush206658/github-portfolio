@@ -23,7 +23,7 @@ function Intro() {
       </p>
       <RevealText as="h2" text="ORIGINALS" className="font-display text-[clamp(3.5rem,9vw,8rem)] leading-[0.85] text-bone" />
       <p className="mt-4 max-w-sm text-[15px] leading-relaxed text-mist">
-        Full-stack and ML productions — including the Navigation and Safety Alert App built in 24 hours at Hack'o'Holics 5.0. Open any title for the full story.
+        AI, computer vision, and full-stack productions on GitHub — click any project card to open its repository directly.
       </p>
       <p className="mt-6 hidden text-xs tracking-[0.24em] text-smoke lg:block">SCROLL TO BROWSE →</p>
     </div>
